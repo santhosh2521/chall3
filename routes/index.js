@@ -4,7 +4,7 @@ var path = require('path')
 
 const { GoogleGenAI } = require("@google/genai");
 
-const ai = new GoogleGenAI({ apiKey: "YOUR_API_KEY_OR_MAYBE_NOT" });
+const ai = new GoogleGenAI({ apiKey: "YOUR_API_KEY_OR_MAYBE_NOT" }); //check
 
 
 const response1 = data => ({ message: data });
